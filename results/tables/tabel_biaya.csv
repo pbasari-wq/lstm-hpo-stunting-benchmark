@@ -1,0 +1,5 @@
+metode,generasi,evaluasi_unik,persen_ruang,detik_latih_kumulatif,persen_waktu_enumerasi,F1_val_terbaik,mencapai_optimum,RS_anggaran_sama_F1_val
+GA,15.5 (11-31),191.7 (135-336),5.68,1611,5.9,0.8095,2/10,0.8063
+CSA,13.1 (11-19),164.8 (129-228),4.88,1440,5.28,0.8083,4/10,0.8057
+ACO,13.0 (11-20),225.1 (184-312),6.67,1774,6.5,0.806,4/10,0.8071
+RS,13.9 (11-23),266.6 (209-430),7.9,2129,7.8,0.806,4/10,0.8077

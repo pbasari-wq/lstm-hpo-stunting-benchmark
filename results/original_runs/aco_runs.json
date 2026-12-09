@@ -1,0 +1,1494 @@
+{
+ "ACO": [
+  {
+   "benih": 0,
+   "konfigurasi": {
+    "HL": 2,
+    "NL": 128,
+    "AF": "tanh",
+    "DO": 0.1,
+    "OP": "rmsprop",
+    "LR": 0.00025
+   },
+   "bugar_validasi": 0.812121,
+   "generasi_terpakai": 14,
+   "n_latih": 257,
+   "n_minta": 280,
+   "rasio_ulang": 0.0821,
+   "detik_cari": 1041.8,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8932790224032587,
+     "sensitivitas": 0.6423076923076922,
+     "presisi": 0.8159174821755053,
+     "f1": 0.7183562445498825,
+     "auc_roc": 0.9493540051679588,
+     "auc_pr": 0.8415209576345897,
+     "mcc": 0.6610748412302446,
+     "n_par": 206721.0,
+     "epoch": 28.4,
+     "ambang": 0.742409941673279,
+     "sd_f1": 0.006043983839021222
+    },
+    "10": {
+     "akurasi": 0.8932790224032587,
+     "sensitivitas": 0.6423076923076922,
+     "presisi": 0.8159174821755053,
+     "f1": 0.7183562445498825,
+     "auc_roc": 0.9493540051679588,
+     "auc_pr": 0.8415209576345897,
+     "mcc": 0.6610748412302446,
+     "n_par": 206721.0,
+     "epoch": 28.4,
+     "ambang": 0.742409941673279,
+     "sd_f1": 0.006043983839021222
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.788889,
+     "bugar_generasi": 0.788889,
+     "n_latih_kumulatif": 20,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.788889,
+     "bugar_generasi": 0.788235,
+     "n_latih_kumulatif": 40,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.788889,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 59,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 78,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788889,
+     "n_latih_kumulatif": 96,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 115,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 134,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 154,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 173,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 191,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 207,
+     "n_minta_kumulatif": 220
+    },
+    {
+     "generasi": 12,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 222,
+     "n_minta_kumulatif": 240
+    },
+    {
+     "generasi": 13,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 240,
+     "n_minta_kumulatif": 260
+    },
+    {
+     "generasi": 14,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 257,
+     "n_minta_kumulatif": 280
+    }
+   ],
+   "akurasi": 0.8932790224032587,
+   "sensitivitas": 0.6423076923076922,
+   "presisi": 0.8159174821755053,
+   "f1": 0.7183562445498825,
+   "auc_roc": 0.9493540051679588,
+   "auc_pr": 0.8415209576345897,
+   "mcc": 0.6610748412302446,
+   "n_par": 206721.0,
+   "epoch": 28.4,
+   "ambang": 0.742409941673279,
+   "sd_f1": 0.006043983839021222
+  },
+  {
+   "benih": 1,
+   "konfigurasi": {
+    "HL": 1,
+    "NL": 16,
+    "AF": "tanh",
+    "DO": 0.5,
+    "OP": "adam",
+    "LR": 0.001
+   },
+   "bugar_validasi": 0.8,
+   "generasi_terpakai": 11,
+   "n_latih": 187,
+   "n_minta": 220,
+   "rasio_ulang": 0.15,
+   "detik_cari": 883.0,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8871690427698574,
+     "sensitivitas": 0.648076923076923,
+     "presisi": 0.7863168862152602,
+     "f1": 0.7088687167459808,
+     "auc_roc": 0.9483353210097396,
+     "auc_pr": 0.8413752932416549,
+     "mcc": 0.6455153458421864,
+     "n_par": 2945.0,
+     "epoch": 37.4,
+     "ambang": 0.766469819545746,
+     "sd_f1": 0.007756032934564137
+    },
+    "10": {
+     "akurasi": 0.8871690427698574,
+     "sensitivitas": 0.648076923076923,
+     "presisi": 0.7863168862152602,
+     "f1": 0.7088687167459808,
+     "auc_roc": 0.9483353210097396,
+     "auc_pr": 0.8413752932416549,
+     "mcc": 0.6455153458421864,
+     "n_par": 2945.0,
+     "epoch": 37.4,
+     "ambang": 0.766469819545746,
+     "sd_f1": 0.007756032934564137
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 18,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 38,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 53,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 71,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 90,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 108,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 125,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 141,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 159,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 173,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 187,
+     "n_minta_kumulatif": 220
+    }
+   ],
+   "akurasi": 0.8871690427698574,
+   "sensitivitas": 0.648076923076923,
+   "presisi": 0.7863168862152602,
+   "f1": 0.7088687167459808,
+   "auc_roc": 0.9483353210097396,
+   "auc_pr": 0.8413752932416549,
+   "mcc": 0.6455153458421864,
+   "n_par": 2945.0,
+   "epoch": 37.4,
+   "ambang": 0.766469819545746,
+   "sd_f1": 0.007756032934564137
+  },
+  {
+   "benih": 2,
+   "konfigurasi": {
+    "HL": 3,
+    "NL": 128,
+    "AF": "sigmoid",
+    "DO": 0.1,
+    "OP": "adam",
+    "LR": 0.001
+   },
+   "bugar_validasi": 0.812121,
+   "generasi_terpakai": 15,
+   "n_latih": 208,
+   "n_minta": 300,
+   "rasio_ulang": 0.3067,
+   "detik_cari": 1155.1,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8814663951120163,
+     "sensitivitas": 0.6942307692307692,
+     "presisi": 0.7383051303446765,
+     "f1": 0.7121523219356714,
+     "auc_roc": 0.9479526933015304,
+     "auc_pr": 0.8289333302056667,
+     "mcc": 0.6408246020578146,
+     "n_par": 338817.0,
+     "epoch": 26.0,
+     "ambang": 0.716987138271332,
+     "sd_f1": 0.010296668738780039
+    },
+    "10": {
+     "akurasi": 0.8814663951120163,
+     "sensitivitas": 0.6942307692307692,
+     "presisi": 0.7383051303446765,
+     "f1": 0.7121523219356714,
+     "auc_roc": 0.9479526933015304,
+     "auc_pr": 0.8289333302056667,
+     "mcc": 0.6408246020578146,
+     "n_par": 338817.0,
+     "epoch": 26.0,
+     "ambang": 0.716987138271332,
+     "sd_f1": 0.010296668738780039
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 17,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 34,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 50,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 62,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 78,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 93,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 109,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 120,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 131,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 144,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 159,
+     "n_minta_kumulatif": 220
+    },
+    {
+     "generasi": 12,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811429,
+     "n_latih_kumulatif": 172,
+     "n_minta_kumulatif": 240
+    },
+    {
+     "generasi": 13,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 186,
+     "n_minta_kumulatif": 260
+    },
+    {
+     "generasi": 14,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 199,
+     "n_minta_kumulatif": 280
+    },
+    {
+     "generasi": 15,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.811429,
+     "n_latih_kumulatif": 208,
+     "n_minta_kumulatif": 300
+    }
+   ],
+   "akurasi": 0.8814663951120163,
+   "sensitivitas": 0.6942307692307692,
+   "presisi": 0.7383051303446765,
+   "f1": 0.7121523219356714,
+   "auc_roc": 0.9479526933015304,
+   "auc_pr": 0.8289333302056667,
+   "mcc": 0.6408246020578146,
+   "n_par": 338817.0,
+   "epoch": 26.0,
+   "ambang": 0.716987138271332,
+   "sd_f1": 0.010296668738780039
+  },
+  {
+   "benih": 3,
+   "konfigurasi": {
+    "HL": 2,
+    "NL": 64,
+    "AF": "tanh",
+    "DO": 0.4,
+    "OP": "adam",
+    "LR": 0.001
+   },
+   "bugar_validasi": 0.8,
+   "generasi_terpakai": 11,
+   "n_latih": 142,
+   "n_minta": 220,
+   "rasio_ulang": 0.3545,
+   "detik_cari": 620.5,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8875763747454176,
+     "sensitivitas": 0.675,
+     "presisi": 0.77060003104784,
+     "f1": 0.7173346491069156,
+     "auc_roc": 0.9525342874180083,
+     "auc_pr": 0.8471352376849557,
+     "mcc": 0.6515416816215631,
+     "n_par": 54657.0,
+     "epoch": 26.6,
+     "ambang": 0.7501427950859071,
+     "sd_f1": 0.013999553524639056
+    },
+    "10": {
+     "akurasi": 0.8875763747454176,
+     "sensitivitas": 0.675,
+     "presisi": 0.77060003104784,
+     "f1": 0.7173346491069156,
+     "auc_roc": 0.9525342874180083,
+     "auc_pr": 0.8471352376849557,
+     "mcc": 0.6515416816215631,
+     "n_par": 54657.0,
+     "epoch": 26.6,
+     "ambang": 0.7501427950859071,
+     "sd_f1": 0.013999553524639056
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 16,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 34,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 48,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 60,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 75,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 88,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 101,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 110,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 122,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 131,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 142,
+     "n_minta_kumulatif": 220
+    }
+   ],
+   "akurasi": 0.8875763747454176,
+   "sensitivitas": 0.675,
+   "presisi": 0.77060003104784,
+   "f1": 0.7173346491069156,
+   "auc_roc": 0.9525342874180083,
+   "auc_pr": 0.8471352376849557,
+   "mcc": 0.6515416816215631,
+   "n_par": 54657.0,
+   "epoch": 26.6,
+   "ambang": 0.7501427950859071,
+   "sd_f1": 0.013999553524639056
+  },
+  {
+   "benih": 4,
+   "konfigurasi": {
+    "HL": 2,
+    "NL": 256,
+    "AF": "relu",
+    "DO": 0.4,
+    "OP": "rmsprop",
+    "LR": 0.0001
+   },
+   "bugar_validasi": 0.8,
+   "generasi_terpakai": 11,
+   "n_latih": 145,
+   "n_minta": 220,
+   "rasio_ulang": 0.3409,
+   "detik_cari": 833.5,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8708757637474542,
+     "sensitivitas": 0.6173076923076923,
+     "presisi": 0.7260651754499253,
+     "f1": 0.6657935667540971,
+     "auc_roc": 0.9262273901808786,
+     "auc_pr": 0.7843100982630885,
+     "mcc": 0.5906082099201095,
+     "n_par": 805761.0,
+     "epoch": 39.2,
+     "ambang": 0.6683363890647891,
+     "sd_f1": 0.09400184745072096
+    },
+    "10": {
+     "akurasi": 0.8708757637474542,
+     "sensitivitas": 0.6173076923076923,
+     "presisi": 0.7260651754499253,
+     "f1": 0.6657935667540971,
+     "auc_roc": 0.9262273901808786,
+     "auc_pr": 0.7843100982630885,
+     "mcc": 0.5906082099201095,
+     "n_par": 805761.0,
+     "epoch": 39.2,
+     "ambang": 0.6683363890647891,
+     "sd_f1": 0.09400184745072096
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 18,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 32,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 48,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 61,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 72,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 83,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 97,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 109,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 120,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 133,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 145,
+     "n_minta_kumulatif": 220
+    }
+   ],
+   "akurasi": 0.8708757637474542,
+   "sensitivitas": 0.6173076923076923,
+   "presisi": 0.7260651754499253,
+   "f1": 0.6657935667540971,
+   "auc_roc": 0.9262273901808786,
+   "auc_pr": 0.7843100982630885,
+   "mcc": 0.5906082099201095,
+   "n_par": 805761.0,
+   "epoch": 39.2,
+   "ambang": 0.6683363890647891,
+   "sd_f1": 0.09400184745072096
+  },
+  {
+   "benih": 5,
+   "konfigurasi": {
+    "HL": 2,
+    "NL": 256,
+    "AF": "sigmoid",
+    "DO": 0.2,
+    "OP": "rmsprop",
+    "LR": 0.00075
+   },
+   "bugar_validasi": 0.8,
+   "generasi_terpakai": 13,
+   "n_latih": 132,
+   "n_minta": 260,
+   "rasio_ulang": 0.4923,
+   "detik_cari": 862.9,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8839103869653767,
+     "sensitivitas": 0.6653846153846154,
+     "presisi": 0.7578541147229512,
+     "f1": 0.7082751690347397,
+     "auc_roc": 0.9437239117471676,
+     "auc_pr": 0.8268074438050974,
+     "mcc": 0.6385427136557892,
+     "n_par": 805761.0,
+     "epoch": 24.6,
+     "ambang": 0.7604599766731264,
+     "sd_f1": 0.010476096724430568
+    },
+    "10": {
+     "akurasi": 0.8839103869653767,
+     "sensitivitas": 0.6653846153846154,
+     "presisi": 0.7578541147229512,
+     "f1": 0.7082751690347397,
+     "auc_roc": 0.9437239117471676,
+     "auc_pr": 0.8268074438050974,
+     "mcc": 0.6385427136557892,
+     "n_par": 805761.0,
+     "epoch": 24.6,
+     "ambang": 0.7604599766731264,
+     "sd_f1": 0.010476096724430568
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.788571,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 13,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.788571,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 27,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 38,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 50,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 59,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 73,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 81,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 87,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 97,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 105,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 112,
+     "n_minta_kumulatif": 220
+    },
+    {
+     "generasi": 12,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 121,
+     "n_minta_kumulatif": 240
+    },
+    {
+     "generasi": 13,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 132,
+     "n_minta_kumulatif": 260
+    }
+   ],
+   "akurasi": 0.8839103869653767,
+   "sensitivitas": 0.6653846153846154,
+   "presisi": 0.7578541147229512,
+   "f1": 0.7082751690347397,
+   "auc_roc": 0.9437239117471676,
+   "auc_pr": 0.8268074438050974,
+   "mcc": 0.6385427136557892,
+   "n_par": 805761.0,
+   "epoch": 24.6,
+   "ambang": 0.7604599766731264,
+   "sd_f1": 0.010476096724430568
+  },
+  {
+   "benih": 6,
+   "konfigurasi": {
+    "HL": 2,
+    "NL": 128,
+    "AF": "sigmoid",
+    "DO": 0.1,
+    "OP": "rmsprop",
+    "LR": 0.00025
+   },
+   "bugar_validasi": 0.812121,
+   "generasi_terpakai": 11,
+   "n_latih": 109,
+   "n_minta": 220,
+   "rasio_ulang": 0.5045,
+   "detik_cari": 566.3,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8786150712830958,
+     "sensitivitas": 0.6634615384615385,
+     "presisi": 0.7375451631364582,
+     "f1": 0.6983406350429474,
+     "auc_roc": 0.9470532697276883,
+     "auc_pr": 0.8210632652020516,
+     "mcc": 0.6241494615325743,
+     "n_par": 206721.0,
+     "epoch": 41.6,
+     "ambang": 0.7389471931457524,
+     "sd_f1": 0.00852646424316113
+    },
+    "10": {
+     "akurasi": 0.8786150712830958,
+     "sensitivitas": 0.6634615384615385,
+     "presisi": 0.7375451631364582,
+     "f1": 0.6983406350429474,
+     "auc_roc": 0.9470532697276883,
+     "auc_pr": 0.8210632652020516,
+     "mcc": 0.6241494615325743,
+     "n_par": 206721.0,
+     "epoch": 41.6,
+     "ambang": 0.7389471931457524,
+     "sd_f1": 0.00852646424316113
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 14,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 26,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 35,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 43,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 52,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 64,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 75,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 86,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 93,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 102,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 109,
+     "n_minta_kumulatif": 220
+    }
+   ],
+   "akurasi": 0.8786150712830958,
+   "sensitivitas": 0.6634615384615385,
+   "presisi": 0.7375451631364582,
+   "f1": 0.6983406350429474,
+   "auc_roc": 0.9470532697276883,
+   "auc_pr": 0.8210632652020516,
+   "mcc": 0.6241494615325743,
+   "n_par": 206721.0,
+   "epoch": 41.6,
+   "ambang": 0.7389471931457524,
+   "sd_f1": 0.00852646424316113
+  },
+  {
+   "benih": 7,
+   "konfigurasi": {
+    "HL": 1,
+    "NL": 256,
+    "AF": "relu",
+    "DO": 0.2,
+    "OP": "adam",
+    "LR": 0.00075
+   },
+   "bugar_validasi": 0.8,
+   "generasi_terpakai": 12,
+   "n_latih": 123,
+   "n_minta": 240,
+   "rasio_ulang": 0.4875,
+   "detik_cari": 615.7,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8859470468431772,
+     "sensitivitas": 0.6692307692307693,
+     "presisi": 0.7651825287170663,
+     "f1": 0.7128221838878005,
+     "auc_roc": 0.9465464122440868,
+     "auc_pr": 0.8294381614136077,
+     "mcc": 0.6452026869877432,
+     "n_par": 279425.0,
+     "epoch": 22.8,
+     "ambang": 0.7068804984092713,
+     "sd_f1": 0.015932530994524425
+    },
+    "10": {
+     "akurasi": 0.8859470468431772,
+     "sensitivitas": 0.6692307692307693,
+     "presisi": 0.7651825287170663,
+     "f1": 0.7128221838878005,
+     "auc_roc": 0.9465464122440868,
+     "auc_pr": 0.8294381614136077,
+     "mcc": 0.6452026869877432,
+     "n_par": 279425.0,
+     "epoch": 22.8,
+     "ambang": 0.7068804984092713,
+     "sd_f1": 0.015932530994524425
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.788889,
+     "bugar_generasi": 0.788889,
+     "n_latih_kumulatif": 15,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 26,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 38,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 50,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 59,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 69,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 79,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.788889,
+     "n_latih_kumulatif": 90,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 98,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 107,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 114,
+     "n_minta_kumulatif": 220
+    },
+    {
+     "generasi": 12,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 123,
+     "n_minta_kumulatif": 240
+    }
+   ],
+   "akurasi": 0.8859470468431772,
+   "sensitivitas": 0.6692307692307693,
+   "presisi": 0.7651825287170663,
+   "f1": 0.7128221838878005,
+   "auc_roc": 0.9465464122440868,
+   "auc_pr": 0.8294381614136077,
+   "mcc": 0.6452026869877432,
+   "n_par": 279425.0,
+   "epoch": 22.8,
+   "ambang": 0.7068804984092713,
+   "sd_f1": 0.015932530994524425
+  },
+  {
+   "benih": 8,
+   "konfigurasi": {
+    "HL": 3,
+    "NL": 128,
+    "AF": "sigmoid",
+    "DO": 0.1,
+    "OP": "adam",
+    "LR": 0.001
+   },
+   "bugar_validasi": 0.812121,
+   "generasi_terpakai": 12,
+   "n_latih": 92,
+   "n_minta": 240,
+   "rasio_ulang": 0.6167,
+   "detik_cari": 371.8,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8814663951120163,
+     "sensitivitas": 0.6942307692307692,
+     "presisi": 0.7383051303446765,
+     "f1": 0.7121523219356714,
+     "auc_roc": 0.9479526933015304,
+     "auc_pr": 0.8289333302056667,
+     "mcc": 0.6408246020578146,
+     "n_par": 338817.0,
+     "epoch": 26.0,
+     "ambang": 0.716987138271332,
+     "sd_f1": 0.010296668738780039
+    },
+    "10": {
+     "akurasi": 0.8814663951120163,
+     "sensitivitas": 0.6942307692307692,
+     "presisi": 0.7383051303446765,
+     "f1": 0.7121523219356714,
+     "auc_roc": 0.9479526933015304,
+     "auc_pr": 0.8289333302056667,
+     "mcc": 0.6408246020578146,
+     "n_par": 338817.0,
+     "epoch": 26.0,
+     "ambang": 0.716987138271332,
+     "sd_f1": 0.010296668738780039
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 10,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 17,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 24,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 31,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 42,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 53,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 60,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 65,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.812121,
+     "n_latih_kumulatif": 71,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 77,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 85,
+     "n_minta_kumulatif": 220
+    },
+    {
+     "generasi": 12,
+     "bugar_terbaik": 0.812121,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 92,
+     "n_minta_kumulatif": 240
+    }
+   ],
+   "akurasi": 0.8814663951120163,
+   "sensitivitas": 0.6942307692307692,
+   "presisi": 0.7383051303446765,
+   "f1": 0.7121523219356714,
+   "auc_roc": 0.9479526933015304,
+   "auc_pr": 0.8289333302056667,
+   "mcc": 0.6408246020578146,
+   "n_par": 338817.0,
+   "epoch": 26.0,
+   "ambang": 0.716987138271332,
+   "sd_f1": 0.010296668738780039
+  },
+  {
+   "benih": 9,
+   "konfigurasi": {
+    "HL": 3,
+    "NL": 128,
+    "AF": "sigmoid",
+    "DO": 0.2,
+    "OP": "rmsprop",
+    "LR": 0.001
+   },
+   "bugar_validasi": 0.811765,
+   "generasi_terpakai": 20,
+   "n_latih": 142,
+   "n_minta": 400,
+   "rasio_ulang": 0.645,
+   "detik_cari": 856.1,
+   "titik_catat": {
+    "5": {
+     "akurasi": 0.8778004073319755,
+     "sensitivitas": 0.7057692307692307,
+     "presisi": 0.7160925514975884,
+     "f1": 0.709242314547922,
+     "auc_roc": 0.946407274895647,
+     "auc_pr": 0.8155055033767462,
+     "mcc": 0.6332631680258866,
+     "n_par": 805761.0,
+     "epoch": 59.4,
+     "ambang": 0.726342444419861,
+     "sd_f1": 0.016357304574860076
+    },
+    "10": {
+     "akurasi": 0.8892057026476579,
+     "sensitivitas": 0.6557692307692308,
+     "presisi": 0.787378957209803,
+     "f1": 0.714989959091846,
+     "auc_roc": 0.947575034784337,
+     "auc_pr": 0.8305813315221643,
+     "mcc": 0.6515246889610757,
+     "n_par": 338817.0,
+     "epoch": 23.0,
+     "ambang": 0.7787954673767093,
+     "sd_f1": 0.011425359000864404
+    }
+   },
+   "riwayat": [
+    {
+     "generasi": 1,
+     "bugar_terbaik": 0.788889,
+     "bugar_generasi": 0.788889,
+     "n_latih_kumulatif": 11,
+     "n_minta_kumulatif": 20
+    },
+    {
+     "generasi": 2,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 20,
+     "n_minta_kumulatif": 40
+    },
+    {
+     "generasi": 3,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 29,
+     "n_minta_kumulatif": 60
+    },
+    {
+     "generasi": 4,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 39,
+     "n_minta_kumulatif": 80
+    },
+    {
+     "generasi": 5,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 46,
+     "n_minta_kumulatif": 100
+    },
+    {
+     "generasi": 6,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 55,
+     "n_minta_kumulatif": 120
+    },
+    {
+     "generasi": 7,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 62,
+     "n_minta_kumulatif": 140
+    },
+    {
+     "generasi": 8,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 68,
+     "n_minta_kumulatif": 160
+    },
+    {
+     "generasi": 9,
+     "bugar_terbaik": 0.8,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 73,
+     "n_minta_kumulatif": 180
+    },
+    {
+     "generasi": 10,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.811765,
+     "n_latih_kumulatif": 81,
+     "n_minta_kumulatif": 200
+    },
+    {
+     "generasi": 11,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 90,
+     "n_minta_kumulatif": 220
+    },
+    {
+     "generasi": 12,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 99,
+     "n_minta_kumulatif": 240
+    },
+    {
+     "generasi": 13,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 107,
+     "n_minta_kumulatif": 260
+    },
+    {
+     "generasi": 14,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 110,
+     "n_minta_kumulatif": 280
+    },
+    {
+     "generasi": 15,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 117,
+     "n_minta_kumulatif": 300
+    },
+    {
+     "generasi": 16,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.788571,
+     "n_latih_kumulatif": 119,
+     "n_minta_kumulatif": 320
+    },
+    {
+     "generasi": 17,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 125,
+     "n_minta_kumulatif": 340
+    },
+    {
+     "generasi": 18,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 131,
+     "n_minta_kumulatif": 360
+    },
+    {
+     "generasi": 19,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 137,
+     "n_minta_kumulatif": 380
+    },
+    {
+     "generasi": 20,
+     "bugar_terbaik": 0.811765,
+     "bugar_generasi": 0.8,
+     "n_latih_kumulatif": 142,
+     "n_minta_kumulatif": 400
+    }
+   ],
+   "akurasi": 0.8892057026476579,
+   "sensitivitas": 0.6557692307692308,
+   "presisi": 0.787378957209803,
+   "f1": 0.714989959091846,
+   "auc_roc": 0.947575034784337,
+   "auc_pr": 0.8305813315221643,
+   "mcc": 0.6515246889610757,
+   "n_par": 338817.0,
+   "epoch": 23.0,
+   "ambang": 0.7787954673767093,
+   "sd_f1": 0.011425359000864404
+  }
+ ]
+}
